@@ -8,6 +8,13 @@
 
 > The 3D clips are **not** in this repo. You import them yourself (free sample or your own MoveKit license). See [Licensing](#licensing).
 
+<p align="center">
+  <img src="docs/screenshots/today.jpg" width="200" alt="Today: a 45-minute full-body workout with the plan below" />
+  <img src="docs/screenshots/player.jpg" width="200" alt="Workout player: 3D clip of Barbell Lunges, set 3 of 3, 8 reps per side" />
+  <img src="docs/screenshots/rest.jpg" width="200" alt="Rest timer at 1:30 with the next exercise shown" />
+  <img src="docs/screenshots/complete.jpg" width="200" alt="Workout complete: 6 exercises, 18 sets, 1-week streak" />
+</p>
+
 ## What the app does
 
 - **Onboarding:** pick your goal (build muscle, get stronger, general fitness), experience level, the equipment you have (or none) and a workout length (10 to 60 minutes).
@@ -57,6 +64,8 @@ This first builds the exercise index from `movekit/catalog.json`, then starts th
 Your phone and computer must be on the same Wi-Fi network. If the app won't load, stop the server (Ctrl+C) and run `npx expo start --tunnel`.
 
 You can also press `w` in the terminal to open the web version in your browser.
+
+> **Tip:** the free sample has only 2 bodyweight exercises, so "Bodyweight only" gives a very short workout. With the free sample, choose **Full gym** in onboarding to see a full workout. You can change your equipment later in Settings.
 
 ## Using your full MoveKit library (optional)
 
