@@ -1,0 +1,31 @@
+# EAS Build uploads what this file allows (it replaces .gitignore for EAS).
+# Same as .gitignore, except the imported MoveKit media and the generated
+# exercise index ARE uploaded, because the app bundles them.
+# Run `npm run import` before `eas build` so they exist.
+
+node_modules/
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+.metro-health-check*
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+.DS_Store
+*.pem
+*.tsbuildinfo
+/ios
+/android
+
+# Secrets: never upload
+.env
+.env.local
+.env*.local
