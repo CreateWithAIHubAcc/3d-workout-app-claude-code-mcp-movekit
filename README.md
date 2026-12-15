@@ -94,7 +94,7 @@ Notes:
 - MoveKit packs are a **one-time commercial purchase**. You don't need a subscription to keep your files.
 - A pack covers **600+ consistent 3D exercise animations, posters and structured metadata**, with **12 months of new releases included**.
 - **One commercial license** covers your own apps, websites, courses and client projects, with **no attribution required**.
-- You can **self-host the clips** or use optional **MoveKit Hosted URLs**.
+- You can **self-host the clips directly in your app** or **backend**.
 - You **cannot** redistribute or resell the raw clip files in public repos or stock libraries, or use them to train AI models.
 
 So please never commit `movekit/`, `src/generated/` or `.env.local`. `.gitignore` already excludes them.
